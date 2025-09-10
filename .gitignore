@@ -1,0 +1,46 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# ---- Virtual environments ----
+venv/
+env/
+.venv/
+ENV/
+
+# ---- Jupyter & notebooks ----
+.ipynb_checkpoints/
+*.ipynb
+
+# ---- Artefacts & logs ----
+artefacts/
+*.log
+logs/
+*.jsonl
+
+# ---- Config & secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- OS generated files ----
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ---- IDE / Editor ----
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
